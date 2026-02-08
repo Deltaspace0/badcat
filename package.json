@@ -1,0 +1,8 @@
+{
+  "name": "badcat",
+  "version": "1.0.0",
+  "homepage": "https://commons.wikimedia.org/wiki/User:Deltaspace42/badcat",
+  "description": "Wikimedia Commons userscript to tag misspelled categories",
+  "author": "Ruslan Gadeev",
+  "license": "MIT"
+}
